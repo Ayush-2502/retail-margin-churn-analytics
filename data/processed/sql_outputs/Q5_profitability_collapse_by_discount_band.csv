@@ -1,0 +1,5 @@
+discount_band,line_items,share_of_items_pct,revenue,total_profit,margin_pct,loss_items,loss_rate_pct,gross_negative_profit
+0% (Full Price),4798,48.01,1087908.47,320987.6,29.51,0,0.0,0.0
+1%-20% (Low),3803,38.05,846522.24,100785.47,11.91,523,13.75,-17616.04
+21%-40% (Moderate),460,4.6,234137.9,-35817.47,-15.3,415,90.22,-38956.65
+>40% (Heavy),933,9.34,128632.25,-99558.59,-77.4,933,100.0,-99558.59

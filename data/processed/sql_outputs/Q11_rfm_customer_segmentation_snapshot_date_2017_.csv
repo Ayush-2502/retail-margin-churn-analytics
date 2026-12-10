@@ -1,0 +1,7 @@
+rfm_segment,customers,share_of_customers_pct,avg_recency_days,avg_orders,total_revenue,share_of_revenue_pct,total_profit
+Loyal Customers,224,28.25,50.4,7.57,683267.72,29.74,77547.78
+Champions,110,13.87,25.7,9.18,576826.92,25.11,67818.08
+At-Risk High-Value,141,17.78,225.3,7.55,528355.95,23.0,90885.07
+Needs Attention / Dormant,170,21.44,352.0,3.67,279722.99,12.18,21622.47
+Recent / Promising,87,10.97,26.5,4.14,137874.86,6.0,18896.17
+Hibernating,61,7.69,150.1,4.16,91152.44,3.97,9627.57

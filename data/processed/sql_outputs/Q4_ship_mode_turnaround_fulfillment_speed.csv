@@ -1,0 +1,5 @@
+ship_mode,orders,avg_ship_days,min_ship_days,max_ship_days,revenue,margin_pct
+Same Day,264,0.04,0,1,128363.13,12.38
+First Class,787,2.18,1,4,351428.42,13.93
+Second Class,964,3.24,1,5,459193.57,12.51
+Standard Class,2994,5.01,3,7,1358215.74,12.08

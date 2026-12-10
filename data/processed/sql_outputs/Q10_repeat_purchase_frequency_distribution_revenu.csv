@@ -1,0 +1,5 @@
+order_tier,customer_count,share_of_customers_pct,total_revenue,share_of_revenue_pct,total_profit,avg_ltv_sales
+1 Order (One-Time),12,1.51,5167.64,0.22,767.35,430.64
+2-4 Orders (Occasional),183,23.08,273560.62,11.91,25415.35,1494.87
+5-7 Orders (Loyal),357,45.02,1032793.75,44.96,128664.14,2892.98
+8+ Orders (VIP),241,30.39,985678.87,42.91,131550.3,4089.95

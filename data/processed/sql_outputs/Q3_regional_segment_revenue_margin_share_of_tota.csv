@@ -1,0 +1,13 @@
+region,segment,orders,revenue,profit,margin_pct,avg_discount_pct,share_of_total_profit_pct,profit_rank
+West,Consumer,825,362880.77,57450.6,15.83,10.75,20.06,1
+East,Consumer,713,350908.17,41190.98,11.74,14.74,14.38,2
+West,Corporate,485,225855.27,34437.43,15.25,11.4,12.02,3
+South,Consumer,444,195580.97,26913.57,13.76,14.21,9.4,4
+East,Home Office,254,127463.73,26709.22,20.95,14.1,9.33,5
+East,Corporate,434,200409.35,23622.58,11.79,14.44,8.25,6
+Central,Corporate,348,157995.81,18703.9,11.84,23.98,6.53,7
+West,Home Office,301,136721.78,16530.42,12.09,10.69,5.77,8
+South,Corporate,247,121885.93,15215.22,12.48,15.77,5.31,9
+Central,Home Office,223,91212.64,12438.41,13.64,20.89,4.34,10
+Central,Consumer,604,252031.43,8564.05,3.4,25.2,2.99,11
+South,Home Office,131,74255.0,4620.63,6.22,14.34,1.61,12
