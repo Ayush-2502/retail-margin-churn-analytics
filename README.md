@@ -3,6 +3,7 @@
 An end-to-end **Business Analytics & SQL Intelligence** project analyzing **9,994 retail order line items** (**5,009 orders**, **793 customers**, **2014–2017**) to diagnose **where heavy discounting destroys operating margin**, identify **high-value at-risk customers**, and translate SQL findings into **Power BI DAX**, **Figma wireframe specifications**, and an **interactive executive dashboard**.
 
 > **Built by:** Ayush Bapusaheb Jawale — B.Tech AI & Data Science (DSY), Sanjivani University  
+> **Live Interactive Dashboard:** https://ayush-2502.github.io/retail-margin-churn-analytics/dashboard/  
 > **Core Toolkit:** SQL (SQLite Star Schema, CTEs, Window Functions) • Python (Pandas, NumPy, Matplotlib, Seaborn) • Power BI (DAX Model Spec) • Figma (UI/UX Wireframe Tokens)
 
 ---
